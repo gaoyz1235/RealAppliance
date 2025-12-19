@@ -1,0 +1,1586 @@
+[
+  {
+    "id": "001_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\001_airfryer_ch\\001_CH.pdf"
+  },
+  {
+    "id": "002_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[2, 3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\002_breadmachine_ch\\002_CH.pdf"
+  },
+  {
+    "id": "003_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\003_airfryer_ch\\003_CH.pdf"
+  },
+  {
+    "id": "004_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[9]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\004_oven_en_fr\\004_EN.pdf"
+  },
+  {
+    "id": "005_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[2, 3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\005_hotpot_ch\\005_CH.pdf"
+  },
+  {
+    "id": "006_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 3, 5]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\006_breadmachine_en_fr_sp\\006_EN.pdf"
+  },
+  {
+    "id": "007_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3, 4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\007_blender_en_fr\\007_EN.pdf"
+  },
+  {
+    "id": "008_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\008_blender_en\\008_EN.pdf"
+  },
+  {
+    "id": "009_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\009_blender_en\\009_EN.pdf"
+  },
+  {
+    "id": "010_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[5]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\010_ricecooker_ch\\010_CH.pdf"
+  },
+  {
+    "id": "011_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[2]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\011_coffeemachine_ch\\011_CH.pdf"
+  },
+  {
+    "id": "012_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\012_ricecooker_ch\\012_CH.pdf"
+  },
+  {
+    "id": "013_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3, 4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\013_airfryer_ch\\013_CH.pdf"
+  },
+  {
+    "id": "014_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\014_hotpot_ch\\014_CH.pdf"
+  },
+  {
+    "id": "015_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[8, 10]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\015_icemaker_en\\015_EN.pdf"
+  },
+  {
+    "id": "016_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\016_hotpot_ch\\016_CH.pdf"
+  },
+  {
+    "id": "017_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[1, 2]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\017_blender_ch\\017_CH.pdf"
+  },
+  {
+    "id": "018_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[5, 9]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\018_kettle_ch\\018_CH.pdf"
+  },
+  {
+    "id": "019_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\019_blender_en_fr_sp\\019_EN.pdf"
+  },
+  {
+    "id": "020_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\020_microwave_en_fr_de_sp\\020_EN.pdf"
+  },
+  {
+    "id": "021_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[5, 9]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\021_kettle_ch\\021_CH.pdf"
+  },
+  {
+    "id": "022_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[4, 5]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\022_coffeemachine_en\\022_EN.pdf"
+  },
+  {
+    "id": "023_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3, 4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\023_slowcooker_en_fr_sp\\023_EN.pdf"
+  },
+  {
+    "id": "024_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[15]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\024_microwave_ch\\024_CH.pdf"
+  },
+  {
+    "id": "025_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[1, 2]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\025_icemaker_en\\025_EN.pdf"
+  },
+  {
+    "id": "027_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[4, 5]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\027_icemaker_en\\027_EN.pdf"
+  },
+  {
+    "id": "028_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[8, 9]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\028_microwave_en\\028_EN.pdf"
+  },
+  {
+    "id": "029_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[6, 7]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\029_microwave_en_sp\\029_EN.pdf"
+  },
+  {
+    "id": "030_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\030_coffeemachine_en_fr_sp\\030_EN.pdf"
+  },
+  {
+    "id": "031_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\031_toaster_ch\\031_CH.pdf"
+  },
+  {
+    "id": "032_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[4, 9]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\032_microwave_ch\\032_CH.pdf"
+  },
+  {
+    "id": "033_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\033_toaster_ch\\033_CH.pdf"
+  },
+  {
+    "id": "034_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[2, 3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\034_microwave_ch\\034_CH.pdf"
+  },
+  {
+    "id": "035_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[1, 2, 7]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\035_coffeemachine_ch\\035_CH.pdf"
+  },
+  {
+    "id": "036_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3, 4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\036_airfryer_en\\036_EN.pdf"
+  },
+  {
+    "id": "037_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\037_toaster_en\\037_EN.pdf"
+  },
+  {
+    "id": "038_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[10, 11]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\038_microwave_en\\038_EN.pdf"
+  },
+  {
+    "id": "039_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[17, 21]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\039_microwave_en\\039_EN.pdf"
+  },
+  {
+    "id": "040_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[1, 6]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\040_washingmachine_en\\040_EN.pdf"
+  },
+  {
+    "id": "041_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\041_mixer_en_fr_sp\\041_EN.pdf"
+  },
+  {
+    "id": "042_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\042_toaster_en\\042_EN.pdf"
+  },
+  {
+    "id": "043_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 1, 2]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\043_toaster_en\\043_EN.pdf"
+  },
+  {
+    "id": "044_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[7]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\044_toaster_en_sp\\044_EN.pdf"
+  },
+  {
+    "id": "045_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 2]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\045_toaster_en\\045_EN.pdf"
+  },
+  {
+    "id": "046_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[5, 9]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\046_washingmachine_en_fr\\046_EN.pdf"
+  },
+  {
+    "id": "047_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\047_mixer_en\\047_EN.pdf"
+  },
+  {
+    "id": "048_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 7]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\048_mixer_en\\048_EN.pdf"
+  },
+  {
+    "id": "049_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 6, 7]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\049_microwave_en_fr_sp\\049_EN.pdf"
+  },
+  {
+    "id": "050_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 3, 8]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\050_microwave_en\\050_EN.pdf"
+  },
+  {
+    "id": "051_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\051_mixer_en\\051_EN.pdf"
+  },
+  {
+    "id": "052_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\052_mixer_en\\052_EN.pdf"
+  },
+  {
+    "id": "053_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\053_mixer_en_sp\\053_EN.pdf"
+  },
+  {
+    "id": "054_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[11, 12]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\054_dryer_en_fr_sp\\054_EN.pdf"
+  },
+  {
+    "id": "055_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\055_oven_en_fr_sp\\055_EN.pdf"
+  },
+  {
+    "id": "056_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\056_oven_en_fr_sp\\056_EN.pdf"
+  },
+  {
+    "id": "057_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 5]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\057_oven_en\\057_EN.pdf"
+  },
+  {
+    "id": "058_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\058_oven_en\\058_EN.pdf"
+  },
+  {
+    "id": "059_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 1, 2]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\059_airfryer_en\\059_EN.pdf"
+  },
+  {
+    "id": "060_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 1, 2]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\060_airfryer_en\\060_EN.pdf"
+  },
+  {
+    "id": "061_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[1, 2, 3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\061_coffeemachine_en\\061_EN.pdf"
+  },
+  {
+    "id": "062_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\062_airfryer_en\\062_EN.pdf"
+  },
+  {
+    "id": "063_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\063_airfryer_en\\063_EN.pdf"
+  },
+  {
+    "id": "064_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[2, 3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\064_airfryer_en\\064_EN.pdf"
+  },
+  {
+    "id": "065_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\065_mixer_ch\\065_CH.pdf"
+  },
+  {
+    "id": "066_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[5]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\066_mixer_en\\066_EN.pdf"
+  },
+  {
+    "id": "067_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\067_coffeemachine_en\\067_EN.pdf"
+  },
+  {
+    "id": "068_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\068_blender_en_fr_sp\\068_EN.pdf"
+  },
+  {
+    "id": "069_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\069_coffeemachine_en_fr\\069_EN.pdf"
+  },
+  {
+    "id": "070_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3, 5]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\070_coffeemachine_en_fr\\070_EN.pdf"
+  },
+  {
+    "id": "071_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3, 10]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\071_coffeemachine_en\\071_EN.pdf"
+  },
+  {
+    "id": "072_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\072_breadmaker_en\\072_EN.pdf"
+  },
+  {
+    "id": "073_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[5]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\073_mixer_ar_en\\073_EN.pdf"
+  },
+  {
+    "id": "074_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 2]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\074_blender_en_sp\\074_EN.pdf"
+  },
+  {
+    "id": "075_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\075_airfryer_en\\075_EN.pdf"
+  },
+  {
+    "id": "076_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\076_slowcooker_en\\076_EN.pdf"
+  },
+  {
+    "id": "077_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[2, 7]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\077_airfryer_ch\\077_CH.pdf"
+  },
+  {
+    "id": "078_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[2]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\078_dryer_en\\078_EN.pdf"
+  },
+  {
+    "id": "079_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[1, 2]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\079_airfryer_en\\079_EN.pdf"
+  },
+  {
+    "id": "080_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[6]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\080_deepfryer_en\\080_EN.pdf"
+  },
+  {
+    "id": "081_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\081_deepfryer_en_fr_sp\\081_EN.pdf"
+  },
+  {
+    "id": "082_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\082_deepfryer_en_fr_sp\\082_EN.pdf"
+  },
+  {
+    "id": "083_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[2, 3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\083_breadmachine_ch\\083_CH.pdf"
+  },
+  {
+    "id": "084_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3, 4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\084_airfryer_ch\\084_CH.pdf"
+  },
+  {
+    "id": "085_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\085_breadmaker_en\\085_EN.pdf"
+  },
+  {
+    "id": "086_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[1, 5]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\086_blender_en\\086_EN.pdf"
+  },
+  {
+    "id": "087_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[0, 3, 4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\087_blender_en\\087_EN.pdf"
+  },
+  {
+    "id": "088_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[1, 2]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\088_oven_en\\088_EN.pdf"
+  },
+  {
+    "id": "089_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\089_blender_en\\089_EN.pdf"
+  },
+  {
+    "id": "090_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[8, 9]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\090_oven_en_fr\\090_EN.pdf"
+  },
+  {
+    "id": "091_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[5]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\091_blender_en_fr_sp\\091_EN.pdf"
+  },
+  {
+    "id": "092_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[7]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\092_microwave_ch\\092_CH.pdf"
+  },
+  {
+    "id": "093_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[4, 5]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\093_ricecooker_ch\\093_CH.pdf"
+  },
+  {
+    "id": "094_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\094_blender_ch\\094_CH.pdf"
+  },
+  {
+    "id": "095_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[6, 7]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\095_oven_de_en_fr_it_sp\\095_EN.pdf"
+  },
+  {
+    "id": "096_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[6, 8]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\096_coffeemachine_ch\\096_CH.pdf"
+  },
+  {
+    "id": "097_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[1]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\097_toaster_ar_de_en_fr_ru_sp\\097_EN.pdf"
+  },
+  {
+    "id": "098_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[7, 9]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\098_microwave_ch\\098_CH.pdf"
+  },
+  {
+    "id": "099_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[3, 4]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\099_oven_ch\\099_CH.pdf"
+  },
+  {
+    "id": "100_find_page",
+    "task": "Instruction_QA",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "This is images from a appliance manual.Please describe shortly about the content of each page, and find out which one (or ones) is the part introduction page.(For example, pages that contain part name, function introduction and diagrams) Output Format:\n- Image1: [Description] - Is this the part page?[Yes/No](reason)\n- Image2: ...\nSummary:Output all ImageX that is the part page(from index 1, ex.Image1,Image2,Image3...) If not exist, output None"
+      },
+      {
+        "from": "gpt",
+        "value": "[2]"
+      }
+    ],
+    "image": [],
+    "pdf": "manuals_pdfs\\100_washingmachine_en\\100_EN.pdf"
+  }
+]
