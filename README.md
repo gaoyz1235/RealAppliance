@@ -1,8 +1,6 @@
 # Appliance Manuals Dataset
-
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-
 A comprehensive multi-task dataset for appliance manual understanding, featuring 100 appliances across 13 appliance categories with multiple tasks
+
 ## 🔗 Links
 
 [<img src="https://img.shields.io/badge/arXiv-2512.00287-red.svg" alt="arXiv"/>](https://arxiv.org/abs/2512.00287)
@@ -92,10 +90,13 @@ git clone https://github.com/gaoyz1235/RealAppliance.git
 If you use this dataset in your research, please cite:
 
 ```bibtex
-@dataset{appliance_manuals_dataset,
-  title={Appliance Manuals Dataset: Multi-Task Learning for Document Understanding and Robotic Manipulation},
-  author={Your Name et al.},
-  year={2024},
-  url={https://github.com/your-username/appliance-manuals-dataset}
+@misc{gao2025realappliancelethighfidelityappliance,
+      title={RealAppliance: Let High-fidelity Appliance Assets Controllable and Workable as Aligned Real Manuals}, 
+      author={Yuzheng Gao and Yuxing Long and Lei Kang and Yuchong Guo and Ziyan Yu and Shangqing Mao and Jiyao Zhang and Ruihai Wu and Dongjiang Li and Hui Shen and Hao Dong},
+      year={2025},
+      eprint={2512.00287},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2512.00287}, 
 }
 ```
