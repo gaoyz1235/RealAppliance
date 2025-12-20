@@ -1,0 +1,56 @@
+{
+    "door": [
+        "camera_front",
+        [
+            582,
+            555,
+            1450,
+            964
+        ]
+    ],
+    "light button": [
+        "camera_front",
+        [
+            666,
+            445,
+            701,
+            468
+        ]
+    ],
+    "on/oven timer dial": [
+        "camera_front",
+        [
+            749,
+            406,
+            828,
+            485
+        ]
+    ],
+    "oven temperature dial": [
+        "camera_front",
+        [
+            904,
+            406,
+            983,
+            485
+        ]
+    ],
+    "function dial": [
+        "camera_front",
+        [
+            1056,
+            406,
+            1135,
+            485
+        ]
+    ],
+    "on/toast timer dial": [
+        "camera_front",
+        [
+            1211,
+            406,
+            1290,
+            485
+        ]
+    ]
+}

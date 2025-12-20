@@ -1,0 +1,38 @@
+{
+    "door": [
+        "camera_front",
+        [
+            521,
+            512,
+            1326,
+            1053
+        ]
+    ],
+    "power selector knob": [
+        "camera_front",
+        [
+            1365,
+            802,
+            1470,
+            905
+        ]
+    ],
+    "time selector knob": [
+        "camera_front",
+        [
+            1364,
+            637,
+            1468,
+            740
+        ]
+    ],
+    "open door button": [
+        "camera_front",
+        [
+            1360,
+            960,
+            1477,
+            1024
+        ]
+    ]
+}

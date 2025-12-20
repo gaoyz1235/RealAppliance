@@ -1,0 +1,38 @@
+{
+    "lever": [
+        "camera_front",
+        [
+            1052,
+            835,
+            1152,
+            916
+        ]
+    ],
+    "heat level knob": [
+        "camera_front",
+        [
+            891,
+            848,
+            976,
+            933
+        ]
+    ],
+    "defrost button": [
+        "camera_front",
+        [
+            915,
+            767,
+            953,
+            808
+        ]
+    ],
+    "pop button": [
+        "camera_front",
+        [
+            915,
+            710,
+            953,
+            751
+        ]
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    "mixer arm": [
+        "camera_top",
+        [
+            790,
+            217,
+            975,
+            704
+        ]
+    ],
+    "eject button": [
+        "camera_top",
+        [
+            869,
+            498,
+            889,
+            510
+        ]
+    ],
+    "speed control lever": [
+        "camera_right",
+        [
+            1079,
+            510,
+            1094,
+            525
+        ]
+    ],
+    "tilt release button": [
+        "camera_right",
+        [
+            1244,
+            729,
+            1260,
+            731
+        ]
+    ]
+}

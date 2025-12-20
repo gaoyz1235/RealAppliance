@@ -1,0 +1,65 @@
+{
+    "pan": [
+        "camera_front",
+        [
+            803,
+            708,
+            1224,
+            1006
+        ]
+    ],
+    "temperature knob": [
+        "camera_front",
+        [
+            830,
+            490,
+            902,
+            563
+        ]
+    ],
+    "time knob": [
+        "camera_front",
+        [
+            1123,
+            490,
+            1195,
+            563
+        ]
+    ],
+    "shake remind button": [
+        "camera_front",
+        [
+            873,
+            585,
+            910,
+            624
+        ]
+    ],
+    "leftward function selection button": [
+        "camera_front",
+        [
+            955,
+            585,
+            992,
+            624
+        ]
+    ],
+    "rightward function selection button": [
+        "camera_front",
+        [
+            1035,
+            585,
+            1071,
+            624
+        ]
+    ],
+    "start/pause/standby button": [
+        "camera_front",
+        [
+            1113,
+            585,
+            1152,
+            624
+        ]
+    ]
+}

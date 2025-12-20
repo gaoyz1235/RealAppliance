@@ -1,0 +1,47 @@
+{
+    "time setting lever": [
+        "camera_top",
+        [
+            1143,
+            469,
+            1187,
+            506
+        ]
+    ],
+    "on/off button": [
+        "camera_front",
+        [
+            823,
+            524,
+            844,
+            551
+        ]
+    ],
+    "aroma button": [
+        "camera_front",
+        [
+            877,
+            524,
+            903,
+            550
+        ]
+    ],
+    "4-cup button": [
+        "camera_front",
+        [
+            1082,
+            523,
+            1108,
+            550
+        ]
+    ],
+    "autostart button": [
+        "camera_right",
+        [
+            826,
+            480,
+            847,
+            508
+        ]
+    ]
+}

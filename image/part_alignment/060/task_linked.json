@@ -1,0 +1,137 @@
+{
+    "basket": [
+        "camera_front",
+        [
+            779,
+            735,
+            1260,
+            1064
+        ]
+    ],
+    "mute on/off button": [
+        "camera_front",
+        [
+            847,
+            543,
+            882,
+            567
+        ]
+    ],
+    "time up button": [
+        "camera_front",
+        [
+            891,
+            527,
+            926,
+            542
+        ]
+    ],
+    "time down button": [
+        "camera_front",
+        [
+            890,
+            568,
+            926,
+            582
+        ]
+    ],
+    "temp up button": [
+        "camera_front",
+        [
+            1111,
+            527,
+            1142,
+            542
+        ]
+    ],
+    "temp down button": [
+        "camera_front",
+        [
+            1112,
+            568,
+            1142,
+            582
+        ]
+    ],
+    "light button": [
+        "camera_front",
+        [
+            1153,
+            543,
+            1188,
+            567
+        ]
+    ],
+    "air fry button": [
+        "camera_front",
+        [
+            826,
+            583,
+            882,
+            639
+        ]
+    ],
+    "bake button": [
+        "camera_front",
+        [
+            890,
+            583,
+            946,
+            639
+        ]
+    ],
+    "broil button": [
+        "camera_front",
+        [
+            951,
+            583,
+            1012,
+            639
+        ]
+    ],
+    "reheat button": [
+        "camera_front",
+        [
+            1091,
+            583,
+            1143,
+            639
+        ]
+    ],
+    "frozen button": [
+        "camera_front",
+        [
+            1025,
+            583,
+            1085,
+            639
+        ]
+    ],
+    "dry button": [
+        "camera_front",
+        [
+            1153,
+            583,
+            1211,
+            639
+        ]
+    ],
+    "power button": [
+        "camera_front",
+        [
+            846,
+            640,
+            882,
+            678
+        ]
+    ],
+    "start/stop button": [
+        "camera_front",
+        [
+            977,
+            640,
+            1059,
+            678
+        ]
+    ]
+}

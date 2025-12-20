@@ -1,0 +1,38 @@
+{
+    "removable vent cover": [
+        "camera_top",
+        [
+            227,
+            6,
+            1535,
+            878
+        ]
+    ],
+    "basket": [
+        "camera_left",
+        [
+            1362,
+            607,
+            1648,
+            665
+        ]
+    ],
+    "timer dial": [
+        "camera_back",
+        [
+            1076,
+            558,
+            1134,
+            578
+        ]
+    ],
+    "adjustable thermostat": [
+        "camera_back",
+        [
+            951,
+            557,
+            1009,
+            578
+        ]
+    ]
+}

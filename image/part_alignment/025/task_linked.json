@@ -1,0 +1,29 @@
+{
+    "front cover": [
+        "camera_top",
+        [
+            596,
+            570,
+            1169,
+            950
+        ]
+    ],
+    "start | stop button": [
+        "camera_top",
+        [
+            837,
+            508,
+            876,
+            546
+        ]
+    ],
+    "hold to clean button": [
+        "camera_top",
+        [
+            883,
+            508,
+            923,
+            546
+        ]
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "pull-out drawer pan": [
+        "camera_front",
+        [
+            833,
+            790,
+            1188,
+            1036
+        ]
+    ],
+    "temperature knob": [
+        "camera_top",
+        [
+            843,
+            594,
+            926,
+            678
+        ]
+    ],
+    "timer knob": [
+        "camera_front",
+        [
+            971,
+            666,
+            1059,
+            753
+        ]
+    ]
+}

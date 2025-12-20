@@ -1,0 +1,74 @@
+{
+    "door": [
+        "camera_front",
+        [
+            532,
+            503,
+            1318,
+            1050
+        ]
+    ],
+    "power level button": [
+        "camera_front",
+        [
+            1426,
+            757,
+            1458,
+            827
+        ]
+    ],
+    "defrost button": [
+        "camera_front",
+        [
+            1372,
+            739,
+            1442,
+            771
+        ]
+    ],
+    "pause/cancel button": [
+        "camera_front",
+        [
+            1384,
+            769,
+            1430,
+            815
+        ]
+    ],
+    "clock/preset button": [
+        "camera_front",
+        [
+            1354,
+            757,
+            1386,
+            827
+        ]
+    ],
+    "weight adj./eco button": [
+        "camera_front",
+        [
+            1372,
+            811,
+            1442,
+            843
+        ]
+    ],
+    "start/quick start button": [
+        "camera_front",
+        [
+            1358,
+            898,
+            1460,
+            998
+        ]
+    ],
+    "time/menu knob": [
+        "camera_front",
+        [
+            1358,
+            898,
+            1460,
+            998
+        ]
+    ]
+}

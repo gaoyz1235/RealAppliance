@@ -1,0 +1,83 @@
+{
+    "door": [
+        "camera_front",
+        [
+            581,
+            590,
+            1301,
+            1015
+        ]
+    ],
+    "function dial": [
+        "camera_front",
+        [
+            1334,
+            642,
+            1420,
+            729
+        ]
+    ],
+    "temp/darkness button": [
+        "camera_front",
+        [
+            1324,
+            841,
+            1358,
+            874
+        ]
+    ],
+    "time/slices button": [
+        "camera_front",
+        [
+            1395,
+            841,
+            1430,
+            874
+        ]
+    ],
+    "temperature conversion button": [
+        "camera_front",
+        [
+            1312,
+            917,
+            1341,
+            946
+        ]
+    ],
+    "frozen foods button": [
+        "camera_front",
+        [
+            1312,
+            947,
+            1341,
+            974
+        ]
+    ],
+    "start/cancel button": [
+        "camera_front",
+        [
+            1342,
+            910,
+            1410,
+            980
+        ]
+    ],
+    "up button": [
+        "camera_front",
+        [
+            1359,
+            824,
+            1394,
+            857
+        ]
+    ],
+    "down button": [
+        "camera_front",
+        [
+            1359,
+            858,
+            1395,
+            890
+        ]
+    ]
+}

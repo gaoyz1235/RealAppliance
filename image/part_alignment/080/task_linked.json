@@ -1,0 +1,38 @@
+{
+    "lid": [
+        "camera_top",
+        [
+            450,
+            101,
+            1314,
+            807
+        ]
+    ],
+    "basket": [
+        "camera_right",
+        [
+            349,
+            444,
+            841,
+            544
+        ]
+    ],
+    "temperature control knob": [
+        "camera_right",
+        [
+            1418,
+            482,
+            1469,
+            506
+        ]
+    ],
+    "timer control knob": [
+        "camera_right",
+        [
+            1467,
+            475,
+            1533,
+            502
+        ]
+    ]
+}

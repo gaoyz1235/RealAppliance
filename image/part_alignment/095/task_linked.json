@@ -1,0 +1,38 @@
+{
+    "door": [
+        "camera_front",
+        [
+            419,
+            411,
+            1432,
+            1044
+        ]
+    ],
+    "thermostat knob": [
+        "camera_front",
+        [
+            1474,
+            513,
+            1580,
+            620
+        ]
+    ],
+    "function knob": [
+        "camera_front",
+        [
+            1474,
+            678,
+            1581,
+            786
+        ]
+    ],
+    "timer knob": [
+        "camera_front",
+        [
+            1474,
+            846,
+            1581,
+            953
+        ]
+    ]
+}

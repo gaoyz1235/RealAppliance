@@ -1,0 +1,38 @@
+{
+    "lid": [
+        "camera_top",
+        [
+            679,
+            328,
+            1063,
+            712
+        ]
+    ],
+    "on/off switch": [
+        "camera_front",
+        [
+            1129,
+            722,
+            1169,
+            775
+        ]
+    ],
+    "high/variable switch": [
+        "camera_front",
+        [
+            860,
+            722,
+            897,
+            775
+        ]
+    ],
+    "variable speed dial": [
+        "camera_front",
+        [
+            976,
+            711,
+            1050,
+            786
+        ]
+    ]
+}

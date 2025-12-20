@@ -1,0 +1,56 @@
+{
+    "lid": [
+        "camera_top",
+        [
+            613,
+            355,
+            1073,
+            773
+        ]
+    ],
+    "off button": [
+        "camera_front",
+        [
+            890,
+            879,
+            928,
+            921
+        ]
+    ],
+    "mix/milkshake/easyclean button": [
+        "camera_front",
+        [
+            926,
+            879,
+            965,
+            921
+        ]
+    ],
+    "puree/smoothie/icy drink button": [
+        "camera_front",
+        [
+            965,
+            879,
+            1003,
+            921
+        ]
+    ],
+    "dice/chop/salsa button": [
+        "camera_front",
+        [
+            1002,
+            879,
+            1041,
+            920
+        ]
+    ],
+    "frind/crush ice/grate button": [
+        "camera_front",
+        [
+            1039,
+            878,
+            1077,
+            920
+        ]
+    ]
+}

@@ -1,0 +1,101 @@
+{
+    "basket": [
+        "camera_front",
+        [
+            737,
+            720,
+            1287,
+            994
+        ]
+    ],
+    "air fry button": [
+        "camera_front",
+        [
+            931,
+            542,
+            1011,
+            571
+        ]
+    ],
+    "roast button": [
+        "camera_front",
+        [
+            1031,
+            543,
+            1108,
+            573
+        ]
+    ],
+    "dehydrate button": [
+        "camera_front",
+        [
+            1030,
+            581,
+            1109,
+            610
+        ]
+    ],
+    "reheat button": [
+        "camera_front",
+        [
+            930,
+            580,
+            1011,
+            609
+        ]
+    ],
+    "power button": [
+        "camera_front",
+        [
+            951,
+            618,
+            1010,
+            649
+        ]
+    ],
+    "start/pause button": [
+        "camera_front",
+        [
+            1030,
+            619,
+            1109,
+            650
+        ]
+    ],
+    "temp up button": [
+        "camera_front",
+        [
+            932,
+            474,
+            977,
+            497
+        ]
+    ],
+    "temp down button": [
+        "camera_front",
+        [
+            931,
+            507,
+            977,
+            533
+        ]
+    ],
+    "time up button": [
+        "camera_front",
+        [
+            1063,
+            475,
+            1107,
+            498
+        ]
+    ],
+    "time down button": [
+        "camera_front",
+        [
+            1063,
+            508,
+            1108,
+            534
+        ]
+    ]
+}

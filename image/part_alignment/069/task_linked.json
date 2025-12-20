@@ -1,0 +1,65 @@
+{
+    "power button": [
+        "camera_front",
+        [
+            709,
+            408,
+            750,
+            448
+        ]
+    ],
+    "grind amount dial": [
+        "camera_front",
+        [
+            779,
+            406,
+            820,
+            448
+        ]
+    ],
+    "filter size button": [
+        "camera_front",
+        [
+            850,
+            408,
+            890,
+            449
+        ]
+    ],
+    "1 cup button": [
+        "camera_front",
+        [
+            1130,
+            409,
+            1171,
+            449
+        ]
+    ],
+    "2 cup button": [
+        "camera_front",
+        [
+            1200,
+            409,
+            1241,
+            449
+        ]
+    ],
+    "steam/hot water dial": [
+        "camera_right",
+        [
+            966,
+            327,
+            1064,
+            428
+        ]
+    ],
+    "program button": [
+        "camera_front",
+        [
+            1059,
+            409,
+            1100,
+            449
+        ]
+    ]
+}

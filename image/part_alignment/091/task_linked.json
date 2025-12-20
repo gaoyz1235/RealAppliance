@@ -1,0 +1,56 @@
+{
+    "lid": [
+        "camera_top",
+        [
+            621,
+            280,
+            1021,
+            683
+        ]
+    ],
+    "power button": [
+        "camera_top",
+        [
+            720,
+            705,
+            839,
+            732
+        ]
+    ],
+    "low button": [
+        "camera_top",
+        [
+            721,
+            741,
+            794,
+            783
+        ]
+    ],
+    "medium button": [
+        "camera_top",
+        [
+            805,
+            740,
+            885,
+            782
+        ]
+    ],
+    "high button": [
+        "camera_top",
+        [
+            896,
+            740,
+            968,
+            782
+        ]
+    ],
+    "pulse button": [
+        "camera_top",
+        [
+            849,
+            705,
+            968,
+            731
+        ]
+    ]
+}

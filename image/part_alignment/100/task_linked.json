@@ -1,0 +1,56 @@
+{
+    "wash timer": [
+        "camera_top",
+        [
+            586,
+            299,
+            634,
+            345
+        ]
+    ],
+    "cycle selector": [
+        "camera_top",
+        [
+            956,
+            300,
+            1004,
+            343
+        ]
+    ],
+    "spin dry timer": [
+        "camera_top",
+        [
+            1145,
+            297,
+            1194,
+            343
+        ]
+    ],
+    "spin dryer lid": [
+        "camera_top",
+        [
+            924,
+            370,
+            1356,
+            852
+        ]
+    ],
+    "wash tub lid": [
+        "camera_top",
+        [
+            390,
+            372,
+            925,
+            854
+        ]
+    ],
+    "water selector": [
+        "camera_top",
+        [
+            759,
+            350,
+            797,
+            371
+        ]
+    ]
+}

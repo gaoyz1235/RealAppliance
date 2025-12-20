@@ -1,0 +1,65 @@
+{
+    "set time button": [
+        "camera_front",
+        [
+            735,
+            472,
+            787,
+            501
+        ]
+    ],
+    "delay brew button": [
+        "camera_front",
+        [
+            735,
+            436,
+            787,
+            464
+        ]
+    ],
+    "carafe button": [
+        "camera_front",
+        [
+            736,
+            397,
+            788,
+            426
+        ]
+    ],
+    "cup size button": [
+        "camera_front",
+        [
+            975,
+            397,
+            1027,
+            426
+        ]
+    ],
+    "brew strength button": [
+        "camera_front",
+        [
+            975,
+            436,
+            1027,
+            464
+        ]
+    ],
+    "single button": [
+        "camera_front",
+        [
+            976,
+            472,
+            1028,
+            501
+        ]
+    ],
+    "brew now button": [
+        "camera_front",
+        [
+            843,
+            476,
+            917,
+            505
+        ]
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "mixer arm": [
+        "camera_top",
+        [
+            667,
+            141,
+            1089,
+            842
+        ]
+    ],
+    "release button": [
+        "camera_right",
+        [
+            1201,
+            697,
+            1248,
+            740
+        ]
+    ],
+    "switch knob": [
+        "camera_right",
+        [
+            1215,
+            779,
+            1331,
+            893
+        ]
+    ]
+}

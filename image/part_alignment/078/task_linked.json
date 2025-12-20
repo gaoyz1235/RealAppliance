@@ -1,0 +1,83 @@
+{
+    "door": [
+        "camera_left",
+        [
+            1449,
+            351,
+            1457,
+            697
+        ]
+    ],
+    "power button": [
+        "camera_top",
+        [
+            1231,
+            1044,
+            1294,
+            1063
+        ]
+    ],
+    "start/pause button": [
+        "camera_top",
+        [
+            1153,
+            1044,
+            1217,
+            1063
+        ]
+    ],
+    "preset button": [
+        "camera_top",
+        [
+            1076,
+            1045,
+            1138,
+            1064
+        ]
+    ],
+    "temp button": [
+        "camera_top",
+        [
+            669,
+            1046,
+            731,
+            1065
+        ]
+    ],
+    "time button": [
+        "camera_top",
+        [
+            592,
+            1046,
+            657,
+            1065
+        ]
+    ],
+    "smart button": [
+        "camera_top",
+        [
+            512,
+            1046,
+            580,
+            1065
+        ]
+    ],
+    "bulky button": [
+        "camera_top",
+        [
+            437,
+            1047,
+            501,
+            1066
+        ]
+    ],
+    "wrinkle guard button": [
+        "camera_top",
+        [
+            1003,
+            1045,
+            1061,
+            1064
+        ]
+    ]
+}

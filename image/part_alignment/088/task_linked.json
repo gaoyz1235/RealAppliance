@@ -1,0 +1,92 @@
+{
+    "oven door": [
+        "camera_front",
+        [
+            641,
+            615,
+            1647,
+            1020
+        ]
+    ],
+    "power button": [
+        "camera_front",
+        [
+            753,
+            1033,
+            786,
+            1061
+        ]
+    ],
+    "mode + button": [
+        "camera_front",
+        [
+            961,
+            1034,
+            995,
+            1062
+        ]
+    ],
+    "mode - button": [
+        "camera_front",
+        [
+            926,
+            1034,
+            960,
+            1062
+        ]
+    ],
+    "temp + button": [
+        "camera_front",
+        [
+            1129,
+            1035,
+            1163,
+            1063
+        ]
+    ],
+    "temp - button": [
+        "camera_front",
+        [
+            1095,
+            1035,
+            1128,
+            1063
+        ]
+    ],
+    "time + button": [
+        "camera_front",
+        [
+            1206,
+            1035,
+            1239,
+            1063
+        ]
+    ],
+    "time - button": [
+        "camera_front",
+        [
+            1172,
+            1035,
+            1205,
+            1063
+        ]
+    ],
+    "start/stop button": [
+        "camera_front",
+        [
+            1247,
+            1035,
+            1298,
+            1063
+        ]
+    ],
+    "light button": [
+        "camera_front",
+        [
+            1304,
+            1036,
+            1336,
+            1063
+        ]
+    ]
+}

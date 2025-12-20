@@ -1,0 +1,47 @@
+{
+    "hour button": [
+        "camera_front",
+        [
+            1189,
+            780,
+            1220,
+            803
+        ]
+    ],
+    "minute button": [
+        "camera_front",
+        [
+            1227,
+            780,
+            1257,
+            803
+        ]
+    ],
+    "colar button": [
+        "camera_front",
+        [
+            1190,
+            812,
+            1220,
+            835
+        ]
+    ],
+    "strong button": [
+        "camera_front",
+        [
+            1227,
+            811,
+            1257,
+            835
+        ]
+    ],
+    "power button": [
+        "camera_front",
+        [
+            1204,
+            845,
+            1244,
+            886
+        ]
+    ]
+}

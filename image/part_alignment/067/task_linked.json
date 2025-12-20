@@ -1,0 +1,20 @@
+{
+    "locker knob": [
+        "camera_top",
+        [
+            811,
+            576,
+            946,
+            711
+        ]
+    ],
+    "power button": [
+        "camera_right",
+        [
+            1103,
+            878,
+            1147,
+            925
+        ]
+    ]
+}

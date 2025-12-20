@@ -1,0 +1,65 @@
+{
+    "lid": [
+        "camera_top",
+        [
+            484,
+            236,
+            1272,
+            688
+        ]
+    ],
+    "prog button": [
+        "camera_top",
+        [
+            612,
+            719,
+            661,
+            768
+        ]
+    ],
+    "colour button": [
+        "camera_top",
+        [
+            700,
+            744,
+            750,
+            793
+        ]
+    ],
+    "size button": [
+        "camera_top",
+        [
+            1004,
+            743,
+            1054,
+            792
+        ]
+    ],
+    "start/stop button": [
+        "camera_top",
+        [
+            1093,
+            717,
+            1142,
+            767
+        ]
+    ],
+    "- button": [
+        "camera_top",
+        [
+            793,
+            842,
+            876,
+            861
+        ]
+    ],
+    "+ button": [
+        "camera_top",
+        [
+            879,
+            841,
+            962,
+            861
+        ]
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "cancel button": [
+        "camera_front",
+        [
+            932,
+            716,
+            962,
+            745
+        ]
+    ],
+    "extra-lift carriage control lever": [
+        "camera_top",
+        [
+            905,
+            840,
+            966,
+            905
+        ]
+    ],
+    "bagel/muffin button": [
+        "camera_front",
+        [
+            932,
+            759,
+            962,
+            788
+        ]
+    ],
+    "defrost button": [
+        "camera_front",
+        [
+            932,
+            802,
+            962,
+            831
+        ]
+    ],
+    "reheat button": [
+        "camera_front",
+        [
+            932,
+            845,
+            961,
+            874
+        ]
+    ],
+    "browning control knob": [
+        "camera_front",
+        [
+            911,
+            901,
+            983,
+            974
+        ]
+    ]
+}

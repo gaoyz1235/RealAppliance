@@ -1,0 +1,56 @@
+{
+    "lever": [
+        "camera_top",
+        [
+            919,
+            847,
+            1002,
+            909
+        ]
+    ],
+    "browning control dial": [
+        "camera_front",
+        [
+            893,
+            895,
+            985,
+            986
+        ]
+    ],
+    "bagel button": [
+        "camera_front",
+        [
+            918,
+            747,
+            949,
+            764
+        ]
+    ],
+    "defrost button": [
+        "camera_front",
+        [
+            919,
+            780,
+            950,
+            796
+        ]
+    ],
+    "reheat button": [
+        "camera_front",
+        [
+            920,
+            810,
+            951,
+            826
+        ]
+    ],
+    "cancel button": [
+        "camera_front",
+        [
+            921,
+            843,
+            952,
+            859
+        ]
+    ]
+}

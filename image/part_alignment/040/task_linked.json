@@ -1,0 +1,38 @@
+{
+    "water level/spin": [
+        "camera_top",
+        [
+            815,
+            867,
+            840,
+            894
+        ]
+    ],
+    "program/delay": [
+        "camera_top",
+        [
+            858,
+            867,
+            886,
+            894
+        ]
+    ],
+    "start/pause": [
+        "camera_top",
+        [
+            900,
+            867,
+            934,
+            894
+        ]
+    ],
+    "power": [
+        "camera_top",
+        [
+            944,
+            867,
+            972,
+            893
+        ]
+    ]
+}

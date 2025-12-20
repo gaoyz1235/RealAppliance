@@ -1,0 +1,38 @@
+{
+    "lid": [
+        "camera_right",
+        [
+            798,
+            549,
+            1520,
+            684
+        ]
+    ],
+    "basket": [
+        "camera_right",
+        [
+            473,
+            551,
+            1004,
+            645
+        ]
+    ],
+    "open button": [
+        "camera_front",
+        [
+            1104,
+            698,
+            1183,
+            739
+        ]
+    ],
+    "temperature control dial": [
+        "camera_front",
+        [
+            973,
+            733,
+            1054,
+            814
+        ]
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "lid": [
+        "camera_top",
+        [
+            758,
+            452,
+            999,
+            692
+        ]
+    ],
+    "pulse power button": [
+        "camera_front",
+        [
+            997,
+            907,
+            1027,
+            958
+        ]
+    ]
+}

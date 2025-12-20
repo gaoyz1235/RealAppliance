@@ -1,0 +1,65 @@
+{
+    "steam/hot water knob": [
+        "camera_right",
+        [
+            946,
+            230,
+            1058,
+            345
+        ]
+    ],
+    "on/off button": [
+        "camera_front",
+        [
+            686,
+            328,
+            726,
+            368
+        ]
+    ],
+    "single filter size button": [
+        "camera_front",
+        [
+            758,
+            328,
+            799,
+            368
+        ]
+    ],
+    "double filter size button": [
+        "camera_front",
+        [
+            829,
+            328,
+            870,
+            368
+        ]
+    ],
+    "single brew size button": [
+        "camera_front",
+        [
+            1072,
+            328,
+            1112,
+            368
+        ]
+    ],
+    "double brew size button": [
+        "camera_front",
+        [
+            1143,
+            328,
+            1183,
+            368
+        ]
+    ],
+    "program button": [
+        "camera_front",
+        [
+            1213,
+            328,
+            1254,
+            368
+        ]
+    ]
+}

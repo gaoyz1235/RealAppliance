@@ -1,0 +1,65 @@
+{
+    "door": [
+        "camera_front",
+        [
+            611,
+            655,
+            1293,
+            986
+        ]
+    ],
+    "function dial": [
+        "camera_front",
+        [
+            1343,
+            762,
+            1423,
+            858
+        ]
+    ],
+    "temp/shade button": [
+        "camera_front",
+        [
+            1326,
+            871,
+            1379,
+            893
+        ]
+    ],
+    "time/slices button": [
+        "camera_front",
+        [
+            1381,
+            871,
+            1434,
+            893
+        ]
+    ],
+    "- button": [
+        "camera_front",
+        [
+            1326,
+            904,
+            1380,
+            926
+        ]
+    ],
+    "+ button": [
+        "camera_front",
+        [
+            1381,
+            904,
+            1434,
+            926
+        ]
+    ],
+    "start/stop button": [
+        "camera_front",
+        [
+            1327,
+            937,
+            1436,
+            959
+        ]
+    ]
+}

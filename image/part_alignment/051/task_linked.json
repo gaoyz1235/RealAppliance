@@ -1,0 +1,29 @@
+{
+    "switch and eject button": [
+        "camera_top",
+        [
+            870,
+            644,
+            884,
+            703
+        ]
+    ],
+    "turbo button": [
+        "camera_top",
+        [
+            867,
+            616,
+            887,
+            624
+        ]
+    ],
+    "arm release button": [
+        "camera_right",
+        [
+            1211,
+            813,
+            1244,
+            845
+        ]
+    ]
+}

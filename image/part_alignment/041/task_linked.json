@@ -1,0 +1,29 @@
+{
+    "mixer arm": [
+        "camera_top",
+        [
+            696,
+            164,
+            1061,
+            928
+        ]
+    ],
+    "head lift button": [
+        "camera_right",
+        [
+            1180,
+            619,
+            1249,
+            688
+        ]
+    ],
+    "speed control knob": [
+        "camera_right",
+        [
+            1207,
+            738,
+            1317,
+            851
+        ]
+    ]
+}

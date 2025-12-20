@@ -1,0 +1,65 @@
+{
+    "lid": [
+        "camera_top",
+        [
+            500,
+            131,
+            1262,
+            789
+        ]
+    ],
+    "menu button": [
+        "camera_front",
+        [
+            864,
+            592,
+            927,
+            640
+        ]
+    ],
+    "crust color button": [
+        "camera_front",
+        [
+            863,
+            657,
+            927,
+            708
+        ]
+    ],
+    "start/pause button": [
+        "camera_front",
+        [
+            1096,
+            592,
+            1160,
+            640
+        ]
+    ],
+    "loaf size button": [
+        "camera_front",
+        [
+            1098,
+            657,
+            1162,
+            708
+        ]
+    ],
+    "delay timer up button": [
+        "camera_front",
+        [
+            954,
+            695,
+            1004,
+            740
+        ]
+    ],
+    "delay timer down button": [
+        "camera_front",
+        [
+            1019,
+            695,
+            1070,
+            740
+        ]
+    ]
+}

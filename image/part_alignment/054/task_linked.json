@@ -1,0 +1,47 @@
+{
+    "door": [
+        "camera_front",
+        [
+            642,
+            104,
+            1390,
+            832
+        ]
+    ],
+    "power button": [
+        "camera_front",
+        [
+            1339,
+            925,
+            1372,
+            956
+        ]
+    ],
+    "programs button": [
+        "camera_front",
+        [
+            1305,
+            925,
+            1334,
+            956
+        ]
+    ],
+    "timer button": [
+        "camera_front",
+        [
+            1269,
+            925,
+            1299,
+            956
+        ]
+    ],
+    "start/pause button": [
+        "camera_front",
+        [
+            1227,
+            925,
+            1260,
+            956
+        ]
+    ]
+}

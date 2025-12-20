@@ -1,0 +1,29 @@
+{
+    "mixer arm": [
+        "camera_top",
+        [
+            739,
+            136,
+            1020,
+            930
+        ]
+    ],
+    "speed control lever": [
+        "camera_top",
+        [
+            681,
+            521,
+            739,
+            557
+        ]
+    ],
+    "motor head locking lever": [
+        "camera_top",
+        [
+            1016,
+            474,
+            1069,
+            511
+        ]
+    ]
+}

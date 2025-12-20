@@ -1,0 +1,29 @@
+{
+    "basket": [
+        "camera_front",
+        [
+            757,
+            733,
+            1276,
+            1018
+        ]
+    ],
+    "temperature control dial": [
+        "camera_top",
+        [
+            723,
+            649,
+            821,
+            752
+        ]
+    ],
+    "time control dial": [
+        "camera_top",
+        [
+            967,
+            648,
+            1065,
+            751
+        ]
+    ]
+}

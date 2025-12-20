@@ -1,0 +1,20 @@
+{
+    "glass lid": [
+        "camera_top",
+        [
+            584,
+            347,
+            1179,
+            769
+        ]
+    ],
+    "off/low/high/warm knob": [
+        "camera_front",
+        [
+            970,
+            917,
+            1059,
+            1006
+        ]
+    ]
+}

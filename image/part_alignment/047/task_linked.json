@@ -1,0 +1,29 @@
+{
+    "mixer arm": [
+        "camera_top",
+        [
+            672,
+            103,
+            1107,
+            1002
+        ]
+    ],
+    "lock switch": [
+        "camera_right",
+        [
+            1166,
+            667,
+            1210,
+            734
+        ]
+    ],
+    "speed control knob": [
+        "camera_right",
+        [
+            1227,
+            730,
+            1320,
+            823
+        ]
+    ]
+}

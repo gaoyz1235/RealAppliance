@@ -1,0 +1,65 @@
+{
+    "dual-opening lid": [
+        "camera_top",
+        [
+            631,
+            378,
+            1031,
+            729
+        ]
+    ],
+    "pulse/off button": [
+        "camera_front",
+        [
+            1041,
+            747,
+            1071,
+            804
+        ]
+    ],
+    "hi/lo button": [
+        "camera_front",
+        [
+            1011,
+            748,
+            1041,
+            805
+        ]
+    ],
+    "puree/clean button": [
+        "camera_front",
+        [
+            979,
+            747,
+            1010,
+            807
+        ]
+    ],
+    "chop/mix button": [
+        "camera_front",
+        [
+            948,
+            747,
+            978,
+            807
+        ]
+    ],
+    "smoothie/blend button": [
+        "camera_front",
+        [
+            919,
+            748,
+            947,
+            805
+        ]
+    ],
+    "ice crush/beat button": [
+        "camera_front",
+        [
+            889,
+            747,
+            918,
+            804
+        ]
+    ]
+}

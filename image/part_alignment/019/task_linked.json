@@ -1,0 +1,47 @@
+{
+    "lid": [
+        "camera_top",
+        [
+            625,
+            316,
+            1062,
+            753
+        ]
+    ],
+    "off button": [
+        "camera_top",
+        [
+            755,
+            740,
+            794,
+            778
+        ]
+    ],
+    "slice/shred button": [
+        "camera_top",
+        [
+            797,
+            749,
+            832,
+            778
+        ]
+    ],
+    "puree/mix button": [
+        "camera_top",
+        [
+            834,
+            753,
+            870,
+            778
+        ]
+    ],
+    "pulse to chop button": [
+        "camera_top",
+        [
+            874,
+            744,
+            910,
+            778
+        ]
+    ]
+}

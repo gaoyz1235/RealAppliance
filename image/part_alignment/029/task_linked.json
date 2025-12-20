@@ -1,0 +1,38 @@
+{
+    "door": [
+        "camera_front",
+        [
+            530,
+            499,
+            1299,
+            1053
+        ]
+    ],
+    "timer knob": [
+        "camera_front",
+        [
+            1343,
+            651,
+            1442,
+            748
+        ]
+    ],
+    "power/function knob": [
+        "camera_front",
+        [
+            1343,
+            809,
+            1442,
+            906
+        ]
+    ],
+    "open door button": [
+        "camera_front",
+        [
+            1300,
+            944,
+            1477,
+            1052
+        ]
+    ]
+}

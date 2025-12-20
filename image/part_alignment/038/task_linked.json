@@ -1,0 +1,74 @@
+{
+    "door": [
+        "camera_front",
+        [
+            518,
+            506,
+            1322,
+            1052
+        ]
+    ],
+    "power button": [
+        "camera_front",
+        [
+            1359,
+            731,
+            1408,
+            753
+        ]
+    ],
+    "express button": [
+        "camera_front",
+        [
+            1412,
+            731,
+            1460,
+            753
+        ]
+    ],
+    "defrost button": [
+        "camera_front",
+        [
+            1359,
+            777,
+            1408,
+            799
+        ]
+    ],
+    "pre-set/clock button": [
+        "camera_front",
+        [
+            1412,
+            777,
+            1460,
+            799
+        ]
+    ],
+    "start button": [
+        "camera_front",
+        [
+            1412,
+            821,
+            1460,
+            842
+        ]
+    ],
+    "auto cooking/time weight knob": [
+        "camera_front",
+        [
+            1379,
+            910,
+            1453,
+            983
+        ]
+    ],
+    "pause/cancel button": [
+        "camera_front",
+        [
+            1359,
+            821,
+            1409,
+            842
+        ]
+    ]
+}

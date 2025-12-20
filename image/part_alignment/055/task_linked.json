@@ -1,0 +1,38 @@
+{
+    "door": [
+        "camera_front",
+        [
+            533,
+            423,
+            1359,
+            958
+        ]
+    ],
+    "on/off oven control/timer": [
+        "camera_front",
+        [
+            1440,
+            810,
+            1541,
+            912
+        ]
+    ],
+    "function dial": [
+        "camera_front",
+        [
+            1440,
+            603,
+            1541,
+            703
+        ]
+    ],
+    "temperature dial": [
+        "camera_front",
+        [
+            1439,
+            461,
+            1540,
+            562
+        ]
+    ]
+}

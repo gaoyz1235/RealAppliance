@@ -1,0 +1,110 @@
+{
+    "door": [
+        "camera_front",
+        [
+            463,
+            439,
+            1346,
+            1042
+        ]
+    ],
+    "microwave button": [
+        "camera_front",
+        [
+            1375,
+            627,
+            1436,
+            658
+        ]
+    ],
+    "air fry": [
+        "camera_front",
+        [
+            1444,
+            627,
+            1503,
+            658
+        ]
+    ],
+    "broil": [
+        "camera_front",
+        [
+            1376,
+            679,
+            1436,
+            703
+        ]
+    ],
+    "convection button": [
+        "camera_front",
+        [
+            1444,
+            679,
+            1503,
+            703
+        ]
+    ],
+    "combi. button": [
+        "camera_front",
+        [
+            1376,
+            726,
+            1436,
+            751
+        ]
+    ],
+    "pro defrost button": [
+        "camera_front",
+        [
+            1444,
+            726,
+            1503,
+            751
+        ]
+    ],
+    "kit. timer clock button": [
+        "camera_front",
+        [
+            1376,
+            772,
+            1436,
+            805
+        ]
+    ],
+    "sound on/off lock 3s button": [
+        "camera_front",
+        [
+            1445,
+            772,
+            1503,
+            805
+        ]
+    ],
+    "stop/cancel button": [
+        "camera_front",
+        [
+            1471,
+            892,
+            1522,
+            939
+        ]
+    ],
+    "knob": [
+        "camera_front",
+        [
+            1378,
+            863,
+            1464,
+            948
+        ]
+    ],
+    "start/+30s button": [
+        "camera_front",
+        [
+            1378,
+            863,
+            1464,
+            948
+        ]
+    ]
+}

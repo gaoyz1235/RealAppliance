@@ -1,0 +1,29 @@
+{
+    "food basket": [
+        "camera_front",
+        [
+            799,
+            779,
+            1193,
+            1068
+        ]
+    ],
+    "temperature controller": [
+        "camera_top",
+        [
+            795,
+            573,
+            892,
+            679
+        ]
+    ],
+    "timer knob": [
+        "camera_front",
+        [
+            949,
+            600,
+            1031,
+            691
+        ]
+    ]
+}

@@ -1,0 +1,65 @@
+{
+    "lid": [
+        "camera_top",
+        [
+            566,
+            232,
+            1187,
+            738
+        ]
+    ],
+    "color button": [
+        "camera_top",
+        [
+            723,
+            781,
+            767,
+            818
+        ]
+    ],
+    "menu button": [
+        "camera_top",
+        [
+            673,
+            781,
+            714,
+            818
+        ]
+    ],
+    "loaf size button": [
+        "camera_top",
+        [
+            700,
+            835,
+            735,
+            870
+        ]
+    ],
+    "start/stop button": [
+        "camera_top",
+        [
+            1021,
+            790,
+            1075,
+            847
+        ]
+    ],
+    "+ button": [
+        "camera_top",
+        [
+            818,
+            876,
+            868,
+            894
+        ]
+    ],
+    "- button": [
+        "camera_top",
+        [
+            901,
+            875,
+            950,
+            894
+        ]
+    ]
+}

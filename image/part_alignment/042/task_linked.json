@@ -1,0 +1,56 @@
+{
+    "lever": [
+        "camera_top",
+        [
+            843,
+            832,
+            924,
+            883
+        ]
+    ],
+    "cancel button": [
+        "camera_front",
+        [
+            1090,
+            759,
+            1116,
+            784
+        ]
+    ],
+    "reheat button": [
+        "camera_front",
+        [
+            1090,
+            793,
+            1116,
+            819
+        ]
+    ],
+    "defrost button": [
+        "camera_front",
+        [
+            1090,
+            826,
+            1116,
+            851
+        ]
+    ],
+    "bagel button": [
+        "camera_front",
+        [
+            1090,
+            861,
+            1116,
+            886
+        ]
+    ],
+    "shade setting knob": [
+        "camera_front",
+        [
+            1078,
+            905,
+            1129,
+            956
+        ]
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "coffeemaker cup": [
+        "camera_front",
+        [
+            839,
+            683,
+            1181,
+            945
+        ]
+    ],
+    "ready tone button": [
+        "camera_front",
+        [
+            958,
+            391,
+            1070,
+            411
+        ]
+    ],
+    "hour button": [
+        "camera_front",
+        [
+            955,
+            395,
+            976,
+            462
+        ]
+    ],
+    "carafe temperature button": [
+        "camera_front",
+        [
+            958,
+            448,
+            1070,
+            469
+        ]
+    ],
+    "clean button": [
+        "camera_front",
+        [
+            910,
+            490,
+            935,
+            515
+        ]
+    ],
+    "bold flavor strength button": [
+        "camera_front",
+        [
+            955,
+            490,
+            980,
+            515
+        ]
+    ],
+    "brew/on & auto off button": [
+        "camera_front",
+        [
+            1001,
+            490,
+            1026,
+            516
+        ]
+    ],
+    "prog/auto on button": [
+        "camera_front",
+        [
+            1048,
+            490,
+            1073,
+            515
+        ]
+    ],
+    "1-4 cup button": [
+        "camera_front",
+        [
+            1092,
+            490,
+            1117,
+            516
+        ]
+    ],
+    "minute button": [
+        "camera_front",
+        [
+            1052,
+            395,
+            1073,
+            462
+        ]
+    ]
+}

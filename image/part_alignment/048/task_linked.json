@@ -1,0 +1,29 @@
+{
+    "mixer arm": [
+        "camera_top",
+        [
+            709,
+            133,
+            1053,
+            874
+        ]
+    ],
+    "speed control knob": [
+        "camera_right",
+        [
+            1231,
+            377,
+            1318,
+            469
+        ]
+    ],
+    "tilting lever": [
+        "camera_back",
+        [
+            981,
+            670,
+            1057,
+            681
+        ]
+    ]
+}

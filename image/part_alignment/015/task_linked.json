@@ -1,0 +1,20 @@
+{
+    "top cover": [
+        "camera_top",
+        [
+            607,
+            468,
+            1150,
+            944
+        ]
+    ],
+    "power on/off button": [
+        "camera_top",
+        [
+            938,
+            377,
+            986,
+            421
+        ]
+    ]
+}
