@@ -1,0 +1,16 @@
+{
+    "prim_name": "Looks/ml_body_01",
+    "mesh_path": "/World/part_08",
+    "Texture":"model/006/textures/006_01_Alb.jpg",
+    "Numbers":[
+        3,48,294,143
+    ],
+    "Marks":{
+        "shade0":[0,6,30,35],
+        "shade1":[47,6,84,35],
+        "shade2":[100,6,134,35],
+        "size0":[152,6,189,35],
+        "size1":[212,6,251,35],
+        "size2":[266,6,298,35]
+    }
+}

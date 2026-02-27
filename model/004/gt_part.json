@@ -1,0 +1,17 @@
+{
+    "door": "part_00",
+    "power off/on": "part_04",
+    "light button": "part_13",
+    "time up button": "part_02",
+    "time down button": "part_15",
+    "temperature left button": "part_03",
+    "temperature right button": "part_08",
+    "shade left button": "part_10",
+    "shade right button": "part_11",
+    "toast": "part_01",
+    "frozen waffle": "part_06",
+    "reheat roll": "part_07",
+    "frozen pizza": "part_12",
+    "reheat quick": "part_14",
+    "frozen hash brown": "part_09"
+}

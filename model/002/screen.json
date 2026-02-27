@@ -1,0 +1,16 @@
+{
+    "prim_name":"Looks/ml_body_01",
+    "mesh_path": "/World/part_08",
+    "Texture":"model/002/textures/002_01_Alb.jpg",
+    "Numbers":[
+        6,56,294,155
+    ],
+    "Marks":{
+        "Light Color":[141,4,197,53],
+        "Medium Color":[204,4,258,53],
+        "Dark Color":[266,4,324,53],
+        "Power-Off":[329,4,376,53],
+        "Nuts":[300,56,380,117],
+        "Manual Operation":[300,118,380,157]
+    }
+}
