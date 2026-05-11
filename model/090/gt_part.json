@@ -1,0 +1,11 @@
+{
+    "door": "part_00",
+    "function dial": "part_01",
+    "temp/darkness button": "part_05",
+    "time/slices button": "part_08",
+    "temperature conversion button": "part_10",
+    "frozen foods button": "part_06",
+    "start/cancel button": "part_07",
+    "up button": "part_11",
+    "down button": "part_09"
+}

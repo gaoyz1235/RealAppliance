@@ -1,0 +1,11 @@
+{
+    "prim_name": "Looks/ml_body_01",
+    "mesh_path": "/World/part_08",
+    "Texture":"model/028/textures/028_012_Alb.jpg",
+    "Numbers":[
+        72,98,205,167
+    ],
+    "Marks":{
+        "Clock":[149,47,182,80]
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "door": "part_02",
+    "function dial": "part_01",
+    "temp/shade button": "part_03",
+    "time/slices button": "part_06",
+    "- button": "part_04",
+    "+ button": "part_07",
+    "start/stop button": "part_05"
+}

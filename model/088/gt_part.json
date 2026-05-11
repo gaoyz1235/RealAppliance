@@ -1,0 +1,12 @@
+{
+    "door": "part_05",
+    "power button": "part_01",
+    "mode + button": "part_11",
+    "mode - button": "part_03",
+    "temp + button": "part_10",
+    "temp - button": "part_00",
+    "time + button": "part_09",
+    "time - button": "part_02",
+    "start/stop button": "part_06",
+    "light button": "part_08"
+}

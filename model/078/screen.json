@@ -1,0 +1,13 @@
+{
+    "prim_name":"Looks/ml_body_01",
+    "mesh_path": "/World/part_05",
+    "Texture":"model/078/textures/093_01_Alb.jpg",
+    "Numbers":[
+        320,475,936,661
+    ],
+    "Marks":{
+        "High":[76,408,255,504],
+        "Med":[76,504,255,600],
+        "Airing":[76,600,255,697]
+    }
+}

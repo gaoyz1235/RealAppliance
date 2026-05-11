@@ -1,0 +1,17 @@
+{
+    "basket": "part_14",
+    "mute on/off button": "part_11",
+    "time up button": "part_04",
+    "time down button": "part_06",
+    "temp up button": "part_07",
+    "temp down button": "part_12",
+    "light button": "part_18",
+    "air fry button": "part_01",
+    "bake button": "part_02",
+    "broil button": "part_00",
+    "reheat button": "part_13",
+    "frozen button": "part_09",
+    "dry button": "part_08",
+    "power button": "part_03",
+    "start/stop button": "part_10"
+}

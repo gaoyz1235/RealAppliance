@@ -1,0 +1,12 @@
+{
+    "prim_name": "Looks/ml_body_01",
+    "mesh_path": "/World/part_14",
+    "Texture":"model/017/textures/017_1_Alb.jpg",
+    "Numbers":[
+        250,50,1000,290
+    ],
+    "Marks":{
+        "Sauce":[1080,20,1200,120],
+        "Ice":[1080,200,1200,300]
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "prim_name":"Looks/ml_body_01",
+    "mesh_path": "/World/part_05",
+    "Texture":"model/072/textures/072_1_Alb.jpg",
+    "Numbers":[
+        283,145,577,288
+    ]
+}

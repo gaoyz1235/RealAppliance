@@ -1,0 +1,11 @@
+{
+    "door": "part_03",
+    "power button": "part_02",
+    "start/pause button": "part_06",
+    "preset button": "part_01",
+    "temp button": "part_10",
+    "time button": "part_09",
+    "smart button": "part_08",
+    "bulky button": "part_04",
+    "wrinkle guard button": "part_07"
+}

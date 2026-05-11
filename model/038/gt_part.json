@@ -1,0 +1,10 @@
+{
+    "door": "part_00",
+    "power button": "part_08",
+    "express button": "part_09",
+    "defrost button": "part_03",
+    "pre-set/clock button": "part_04",
+    "start button": "part_05",
+    "auto cooking/time weight knob": "part_02",
+    "pause/cancel button": "part_06"
+}

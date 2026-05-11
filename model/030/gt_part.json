@@ -1,0 +1,9 @@
+{
+    "set time button": "part_02",
+    "delay brew button": "part_06",
+    "carafe button": "part_05",
+    "cup size button": "part_04",
+    "brew strength button": "part_01",
+    "single button": "part_03",
+    "brew now button": "part_00"
+}
