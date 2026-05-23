@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/teaser.png" alt="RealAppliance teaser" width="100%"/>
+</p>
+
 # Appliance Manuals Dataset
 A comprehensive multi-task dataset for appliance manual understanding, featuring 100 appliances across 13 appliance categories with multiple tasks
 
@@ -64,13 +68,6 @@ This dataset contains appliance manuals in multiple languages (Chinese, English,
 
 **Output**: One and only one atomic action (string). The model must select a single next-step from the allowed atomic actions, using the image and the provided history/conduct to decide.
 
-**Usage**:
-Run the example runner to evaluate or debug on a specific appliance id (example):
-
-```bash
-python benchmark_task4_example.py --manual_id 004
-```
-
 ## 📁 Data Structure
 
 ```
@@ -96,9 +93,12 @@ dataset/
 │   └── mech_utils_class.py   # Mechanisms' code used by all appliances
 ├── task_1_keypage.json             # Key page finding task
 ├── task_2_open_planning.json       # Open planning task
-└── task_3_part_alignment.json      # Part alignment task
-└── task_4_closeloop.json      # Closeloop Adjustment task
-└── benchmark_task4_example.py      #Example code for running task 4
+├── task_3_part_alignment.json      # Part alignment task
+├── task_4_closeloop.json           # Closeloop Adjustment task
+├── benchmark_task1.py              # Benchmark script for task 1
+├── benchmark_task2.py              # Benchmark script for task 2
+├── benchmark_task3.py              # Benchmark script for task 3
+└── benchmark_task4_example.py      # Example code for running task 4
 ```
 
 ## 🚀 Usage
@@ -107,13 +107,41 @@ dataset/
 
 ```bash
 git clone https://github.com/gaoyz1235/RealAppliance.git
+pip install -r requirements.txt
 ```
 
-### Conduct closeloop adjustment
+Set your LLM API credentials before running benchmarks:
 
-There is an example code for evaluating task 4 with benchmark_task4_example.py
 ```bash
-python benchmark_task4_example.py --manual_id desired_appliance_id(e.x. 001)
+export OPENAI_API_KEY=your_api_key
+export OPENAI_BASE_URL=https://your-api-endpoint/v1   # optional, for OpenAI-compatible APIs
+```
+
+### Benchmark Task 1–3
+
+Task 1–3 benchmarks load annotated samples from JSON, convert manual PDFs to images, send them to a vision-language model, parse the model response, and report evaluation metrics.
+
+Run on a specific appliance (e.g. manual `001`):
+```bash
+python benchmark_task1.py --llm gpt-4o-mini --manual_id 001
+python benchmark_task2.py --llm gpt-4o-mini --manual_id 001
+python benchmark_task3.py --llm gpt-4o-mini --manual_id 001
+```
+Omit `--manual_id` to evaluate all samples in the corresponding task JSON file.
+
+Results are saved to:
+- `result/{llm}_taskN/{manual_id}/detailed_results.json` — per-sample predictions
+- `result/{llm}_taskN/{manual_id}/summary.json` — aggregated metrics
+- `benchmark_taskN_{llm}.json` — summary at project root
+
+### Benchmark Task 4: Closeloop Adjustment
+
+Task 4 requires [Isaac Sim](https://docs.isaacsim.omniverse.nvidia.com/latest/installation/download.html). Please install ISAAC SIM 4.5.0 from the official NVIDIA documentation before running the benchmark.
+
+Task 4 is evaluated with `benchmark_task4_example.py`:
+
+```bash
+python benchmark_task4_example.py --manual_id 001 --llm_model gpt-4o-mini
 ```
 
 
